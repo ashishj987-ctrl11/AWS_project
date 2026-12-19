@@ -1,6 +1,9 @@
 # AWS_project
 
 <img width="1917" height="1007" alt="image" src="https://github.com/user-attachments/assets/cd448768-88a9-42bb-b512-5e0fc4cb6254" />
+<img width="1892" height="972" alt="image" src="https://github.com/user-attachments/assets/82e04c93-e25a-4e4f-b96e-a2f86f1c73b9" />
+<img width="1881" height="1000" alt="image" src="https://github.com/user-attachments/assets/01d7464d-1358-43aa-996d-bf086bdb93b5" />
+
 
 
 # Static Web Application Deployment on AWS EC2 using Apache (HTTPD)
