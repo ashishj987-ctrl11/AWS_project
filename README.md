@@ -39,7 +39,7 @@ dnf update -y
 dnf install git httpd -y
 
 # 3. Clone the web application repository
-git clone https://github.com
+git clone https://github.com/ashishj987-ctrl11/AWSDemo.git
 
 # 4. Deploy website files to the Apache web root directory
 \cp -rf AWSDemo/* /var/www/html/
